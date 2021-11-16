@@ -1,1 +1,81 @@
-Welcome to the TP-POO wiki!
+# CLASSES
+
+**Departamento de (Informática?)?** -> Número do departamento, Composto por vários cursos(ArrayList de Cursos), Localização, Professor Regente do Departamento(Professor do tipo Professor), Professores que fazem parte do Departamento(ArrayList de Professores), Contactos do Departamento
+Curso -> Número do curso; Composto por várias disciplinas(ArrayList de Disciplinas), por um Código de Curso, Nome, Duração em horas, Média do Último Colocado, data de início, data de fim, alunos(ArrayList de Alunos).
+
+***
+
+**Disciplina** -> Número da disciplina, Nome
+
+**DisciplinaDaUniversidade EXTENDS Disciplina** -> Alunos Inscritos (ArrayList de Aluno), Professores que lecionam(ArrayList de Disciplinas), Frequencias(ArrayList de Frequencias)
+
+**DisciplinaDeIngresso EXTENDS Disciplina** -> e/ou  e tudo o que está em Disciplina(Usar Extends)
+***
+**Pessoa** ->  Nome, telefone, Local de Origem, email, data de nascimento(para a partir daí calcular a idade)
+
+**Aluno EXTENDS Pessoa** -> Número de aluno, ano de escolaridade, Disciplinas em que está inscrito(ArrayList de Disciplinas), Media no momento(Média das "média" de MediaAtual)
+
+**Professor EXTENDS Pessoa** -> Número de Professor, Rating, Disciplinas que lecionam(ArrayList de Disciplinas)
+***
+**MédiaDisciplina** -> Média, disciplina, notas(ArrayList de Resultados) 
+
+**Resultado** -> Frequência, nota 
+
+**Contactos** -> ArrayList de Telefone, email
+
+**Telefone** -> Número, tipo
+
+**Frequência** -> ID, Disciplina, Data da Frequência, Professor que a fez, Nº de Perguntas, Perguntas(ArrayList de Perguntas)
+
+**Perguntas** -> Número, Cotação, Texto
+
+***
+# OBJETICOS NA MAIN
+
+**Fundamental:**
+
+Para Aluno/curso/professor
+
+1 – Criar aluno/curso/professor; 
+
+2 – Consultar todos os aluno/curso/professor; (Mostrando os respetivos dados)
+
+3 – Modificar um aluno/curso/professor;
+
+4 – Apagar um aluno/curso/professor;
+
+**Extra:**
+
+**Departamento de ...? :**
+1. Mostrar todos os cursos desse departamento;
+2. Pesquisar curso por nome;
+
+**Cursos:**
+1. Qual foi o curso mais frequentado?
+2. Pesquisar curso por palavra contida no nome 
+3. Qual o curso com uma maior carga horária?
+4. Dado o nome do curso, mostrar as suas provas de ingresso e média do último colocado e a sua duração
+
+**Disciplinas:**
+1. Qual a disciplina com a frequência mais longa?
+2. Descobrir quais são os professores de determinadas disciplinas.
+4. Mostrar os alunos inscritos em cada disciplina.
+
+**Frequências:**
+1. Listar Frequências criadas, passando o nome da disciplina;
+2. Dado um ID de um frequência, mostrar toda a frequência;
+3. Dado o ID de uma frequência, mostrar a pergunta com maior cotação;
+
+**Professores:**
+1. Qual o professor que lecionou mais cursos?
+2. Quais são os professores deslocados?
+3. Pesquisar professor por palavra contida no nome
+4. Qual é o professor com melhor ranking?
+5. Qual o professor mais velho e o mais novo?
+
+**Alunos:**
+1. Quais os alunos que moram na cidade onde a escola está localizada?
+2. Pesquisar alunos por palavra contida no nome
+3. Qual o aluno mais velho e o mais novo?
+4. Qual o aluno com melhor média?
+5. Aluno com melhor nota numa dada frequência?
