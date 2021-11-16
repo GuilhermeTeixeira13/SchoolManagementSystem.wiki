@@ -17,17 +17,17 @@ Curso -> Número do curso; Composto por várias disciplinas(ArrayList de Discipl
 
 **Professor EXTENDS Pessoa** -> Número de Professor, Rating, Disciplinas que lecionam(ArrayList de Disciplinas)
 ***
-**MediaDisciplina** -> média, disciplina, notas(ArrayList de NotasNaFreq) 
+**MédiaDisciplina** -> Média, disciplina, notas(ArrayList de Resultados) 
 
-**Resultado** -> Frequencia, nota 
+**Resultado** -> Frequência, nota 
 
 **Contactos** -> ArrayList de Telefone, email
 
-**Telefone** -> numero, tipo
+**Telefone** -> Número, tipo
 
-**Frequencia** -> ID, Disciplina, Data da Freq, Professor que a fez, nº de perguntas, Perguntas(ArrayList de Perguntas)
+**Frequência** -> ID, Disciplina, Data da Frequência, Professor que a fez, Nº de Perguntas, Perguntas(ArrayList de Perguntas)
 
-**Perguntas** -> Número, Cotação, texto
+**Perguntas** -> Número, Cotação, Texto
 
 ***
 # OBJETICOS NA MAIN
@@ -61,7 +61,7 @@ Para Aluno/curso/professor
 2. Descobrir quais são os professores de determinadas disciplinas.
 4. Mostrar os alunos inscritos em cada disciplina.
 
-**Frequvncias:**
+**Frequências:**
 1. Listar Frequências criadas, passando o nome da disciplina;
 2. Dado um ID de um frequência, mostrar toda a frequência;
 3. Dado o ID de uma frequência, mostrar a pergunta com maior cotação;
