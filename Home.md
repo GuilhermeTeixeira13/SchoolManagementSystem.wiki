@@ -48,7 +48,7 @@
 **Extra:**
 
 **Escola Profissional de Informática: (João 10-12)** 
-1. Mostrar todos os cursos dessea Escola;
+1. Mostrar todos os cursos dessa Escola;
 2. Pesquisar curso por palavra contida no nome;
 3. Mostrar dados sobre o diretor (incluindo as disciplinas que leciona, caso lecione?);
 
