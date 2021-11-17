@@ -1,39 +1,41 @@
 # CLASSES
 
-**Departamento de Informática (Gui 26-11)** -> Número do departamento, Composto por vários cursos(ArrayList de Cursos), Localização, Professor Regente do Departamento(Professor do tipo Professor), Professores que fazem parte do Departamento(ArrayList de Professores), Contactos do Departamento
+**Escola Professional de Informática (Gui 26-11)** -> Número da Escola, Composto por vários cursos(ArrayList de Cursos), Localização, Diretor da Escola, Professores que fazem parte da Escola(ArrayList de Professores), Contactos da Escola
 
 **Curso (Gui 26-11)** -> Código de Curso; Composto por várias disciplinas(ArrayList de Disciplinas),Disciplinas de Ingesso(ArrayList de Disciplinas), Nome, Duração em horas, Média do Último Colocado, data de início, data de fim, alunos(ArrayList de Alunos).
 
 ***
 
-**Disciplina* (João 26-11)* -> Número da disciplina, Nome, Alunos Inscritos (ArrayList de Aluno), Professores que lecionam(ArrayList de Disciplinas), Frequencias(ArrayList de Frequencias)
+**Disciplina* (João 26-11)* -> Número da disciplina, Nome, Alunos Inscritos (ArrayList de Aluno), Professores que lecionam(ArrayList de Professores), Frequencias(ArrayList de Frequencias)
 
 **ProvasDeIngresso (João 26-11)** -> Nome, Código, Disciplinas (ArrayList de Strings), e/ou(String)
 ***
 **Pessoa (Gui 26-11)** ->  Nome, telefone, Local de Origem, email, data de nascimento(para a partir daí calcular a idade)
 
-**Aluno EXTENDS Pessoa (Gui 26-11)** -> Número de aluno, ano de escolaridade, Disciplinas em que está inscrito(ArrayList de Disciplinas), Media no momento(Média das "média" de MediaAtual)
+**Aluno EXTENDS Pessoa (Gui 26-11)** -> Número de aluno, ano de escolaridade, Media no momento(Média das "média" de MediaAtual)
 
-**Professor EXTENDS Pessoa (Gui 26-11)** -> Número de Professor, Rating, Disciplinas que lecionam(ArrayList de Disciplinas)
+**Professor EXTENDS Pessoa (Gui 26-11)** -> Número de Professor, Rating
+
+**Diretor EXTENDS Pessoa (Gui 26-11)** -> Anos de serviço, Formação Académica
 ***
 **MédiaDisciplina (Tiago 26-11)** -> Média, disciplina, notas(ArrayList de Resultados) 
 
-**Resultado (Cáudio 26-11)** -> Frequência, nota 
+**Resultado (Cláudio 26-11)** -> Frequência, nota 
 
 **Contactos (Tiago 26-11)** -> ArrayList de Telefone, email
 
 **Telefone (Tiago 26-11)** -> Número, tipo
 
-**Frequência (Cáudio 26-11)** -> ID, Disciplina, Data da Frequência, Professor que a fez, Nº de Perguntas, Perguntas(ArrayList de Perguntas)
+**Frequência (Cláudio 26-11)** -> ID, Disciplina, Data da Frequência, Professor que a fez, Nº de Perguntas, Perguntas(ArrayList de Perguntas), Nível de dificuldade
 
-**Perguntas (Cáudio 26-11)** -> Número, Cotação, Texto
+**Perguntas (Cláudio 26-11)** -> Número, Cotação, Texto
 
 ***
 # OBJETICOS NA MAIN
 
 **Fundamental:**
 
-Para Aluno/curso/professor
+Para Aluno(Tiago 5-10)/Curso(Cláudio 5-10)/Professor(Gui 5-10)
 
 1 – Criar aluno/curso/professor; 
 
@@ -45,36 +47,39 @@ Para Aluno/curso/professor
 
 **Extra:**
 
-**Departamento de ...? :**
+**Escola Profissional de Informática :**
 1. Mostrar todos os cursos desse departamento;
 2. Pesquisar curso por nome;
+3. Mostrar dados sobre o diretor (incluindo as disciplinas que leciona, caso lecione?);
 
 **Cursos:**
 1. Qual foi o curso mais frequentado?
-2. Pesquisar curso por palavra contida no nome 
+2. Pesquisar curso por palavra contida no nome ;
 3. Qual o curso com uma maior carga horária?
-4. Dado o nome do curso, mostrar as suas provas de ingresso e média do último colocado e a sua duração
+4. Dado o nome do curso, mostrar as suas provas de ingresso e média do último colocado e a sua duração;
 
 **Disciplinas:**
 1. Qual a disciplina com a frequência mais longa?
-2. Descobrir quais são os professores de determinadas disciplinas.
-4. Mostrar os alunos inscritos em cada disciplina.
+2. Descobrir quais são os professores de determinadas disciplinas;
+4. Mostrar os alunos inscritos em cada disciplina;
+5. Mostrar disciplinas dada parte do nome;
 
 **Frequências:**
-1. Listar Frequências criadas, passando o nome da disciplina;
-2. Dado um ID de um frequência, mostrar toda a frequência;
+1. Listar Frequências criadas, dado o nome da disciplina;
+2. Dado um ID de uma frequência, mostrar toda a frequência;
 3. Dado o ID de uma frequência, mostrar a pergunta com maior cotação;
+4. Mostrar frequências por nível de dificuldade;
 
 **Professores:**
 1. Qual o professor que lecionou mais cursos?
 2. Quais são os professores deslocados?
-3. Pesquisar professor por palavra contida no nome
+3. Pesquisar professor por palavra contida no nome;
 4. Qual é o professor com melhor ranking?
 5. Qual o professor mais velho e o mais novo?
 
 **Alunos:**
 1. Quais os alunos que moram na cidade onde a escola está localizada?
-2. Pesquisar alunos por palavra contida no nome
+2. Pesquisar alunos por palavra contida no nome;
 3. Qual o aluno mais velho e o mais novo?
 4. Qual o aluno com melhor média?
 5. Aluno com melhor nota numa dada frequência?
