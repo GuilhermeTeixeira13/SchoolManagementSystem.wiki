@@ -35,7 +35,7 @@
 
 **Fundamental:**
 
-Para Aluno(Tiago 5-10)/Curso(Cláudio 5-10)/Professor(Gui 5-10)
+Para Aluno(Tiago 10-12)/Curso(Cláudio 10-12)/Professor(Gui 10-12)
 
 1 – Criar aluno/curso/professor; 
 
@@ -47,37 +47,37 @@ Para Aluno(Tiago 5-10)/Curso(Cláudio 5-10)/Professor(Gui 5-10)
 
 **Extra:**
 
-**Escola Profissional de Informática: (João 5-10)** 
+**Escola Profissional de Informática: (João 10-12)** 
 1. Mostrar todos os cursos dessea Escola;
 2. Pesquisar curso por palavra contida no nome;
 3. Mostrar dados sobre o diretor (incluindo as disciplinas que leciona, caso lecione?);
 
-**Cursos: (Gui 5-10)**
+**Cursos: (Gui 10-12)**
 1. Qual foi o curso mais frequentado?
 2. Pesquisar curso por palavra contida no nome ;
 3. Qual o curso com uma maior carga horária?
 4. Dado o nome do curso, mostrar as suas provas de ingresso e média do último colocado e a sua duração;
 
-**Disciplinas: (Cláudio 5-10)**
+**Disciplinas: (Cláudio 10-12)**
 1. Qual a disciplina com a frequência mais longa?
 2. Descobrir quais são os professores de determinadas disciplinas;
 4. Mostrar os alunos inscritos em cada disciplina;
 5. Mostrar disciplinas dada parte do nome;
 
-**Frequências: (Tiago 5-10)**
+**Frequências: (Tiago 10-12)**
 1. Listar Frequências criadas, dado o nome da disciplina;
 2. Dado um ID de uma frequência, mostrar toda a frequência;
 3. Dado o ID de uma frequência, mostrar a pergunta com maior cotação;
 4. Mostrar frequências por nível de dificuldade;
 
-**Professores: (João 5-10)**
+**Professores: (João 10-12)**
 1. Qual o professor que lecionou mais cursos?
 2. Quais são os professores deslocados?
 3. Pesquisar professor por palavra contida no nome;
 4. Qual é o professor com melhor ranking?
 5. Qual o professor mais velho e o mais novo?
 
-**Alunos: (Gui 5-10)**
+**Alunos: (Gui 10-12)**
 1. Quais os alunos que moram na cidade onde a escola está localizada?
 2. Pesquisar alunos por palavra contida no nome;
 3. Qual o aluno mais velho e o mais novo?
