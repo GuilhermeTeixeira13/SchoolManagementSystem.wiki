@@ -35,7 +35,7 @@
 
 **Fundamental:**
 
-Para Aluno(Tiago 10-12)/Curso(Cláudio 10-12)/Professor(Gui 10-12)
+**Para Aluno(Tiago 10-12)/Curso(Cláudio 10-12)/Professor(Gui 10-12)**
 
 1 – Criar aluno/curso/professor; 
 
