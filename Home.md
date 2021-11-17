@@ -6,7 +6,7 @@
 
 ***
 
-**Disciplina* (João 26-11)* -> Número da disciplina, Nome, Alunos Inscritos (ArrayList de Aluno), Professores que lecionam(ArrayList de Professores), Frequencias(ArrayList de Frequencias)
+**Disciplina (João 26-11)** -> Número da disciplina, Nome, Alunos Inscritos (ArrayList de Aluno), Professores que lecionam(ArrayList de Professores), Frequencias(ArrayList de Frequencias)
 
 **ProvasDeIngresso (João 26-11)** -> Nome, Código, Disciplinas (ArrayList de Strings), e/ou(String)
 ***
