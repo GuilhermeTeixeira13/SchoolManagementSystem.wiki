@@ -1,32 +1,32 @@
 # CLASSES
 
-**Departamento de (Informática?)?** -> Número do departamento, Composto por vários cursos(ArrayList de Cursos), Localização, Professor Regente do Departamento(Professor do tipo Professor), Professores que fazem parte do Departamento(ArrayList de Professores), Contactos do Departamento
+**Departamento de Informática (Gui 26-11)** -> Número do departamento, Composto por vários cursos(ArrayList de Cursos), Localização, Professor Regente do Departamento(Professor do tipo Professor), Professores que fazem parte do Departamento(ArrayList de Professores), Contactos do Departamento
 
-**Curso** -> Código de Curso; Composto por várias disciplinas(ArrayList de Disciplinas),Disciplinas de Ingesso(ArrayList de Disciplinas), Nome, Duração em horas, Média do Último Colocado, data de início, data de fim, alunos(ArrayList de Alunos).
+**Curso (Gui 26-11)** -> Código de Curso; Composto por várias disciplinas(ArrayList de Disciplinas),Disciplinas de Ingesso(ArrayList de Disciplinas), Nome, Duração em horas, Média do Último Colocado, data de início, data de fim, alunos(ArrayList de Alunos).
 
 ***
 
-**Disciplina** -> Número da disciplina, Nome, Alunos Inscritos (ArrayList de Aluno), Professores que lecionam(ArrayList de Disciplinas), Frequencias(ArrayList de Frequencias)
+**Disciplina* (João 26-11)* -> Número da disciplina, Nome, Alunos Inscritos (ArrayList de Aluno), Professores que lecionam(ArrayList de Disciplinas), Frequencias(ArrayList de Frequencias)
 
-**ProvasDeIngresso** -> Nome, Código, Disciplinas (ArrayList de Strings), e/ou(String)
+**ProvasDeIngresso (João 26-11)** -> Nome, Código, Disciplinas (ArrayList de Strings), e/ou(String)
 ***
-**Pessoa** ->  Nome, telefone, Local de Origem, email, data de nascimento(para a partir daí calcular a idade)
+**Pessoa (Gui 26-11)** ->  Nome, telefone, Local de Origem, email, data de nascimento(para a partir daí calcular a idade)
 
-**Aluno EXTENDS Pessoa** -> Número de aluno, ano de escolaridade, Disciplinas em que está inscrito(ArrayList de Disciplinas), Media no momento(Média das "média" de MediaAtual)
+**Aluno EXTENDS Pessoa (Gui 26-11)** -> Número de aluno, ano de escolaridade, Disciplinas em que está inscrito(ArrayList de Disciplinas), Media no momento(Média das "média" de MediaAtual)
 
-**Professor EXTENDS Pessoa** -> Número de Professor, Rating, Disciplinas que lecionam(ArrayList de Disciplinas)
+**Professor EXTENDS Pessoa (Gui 26-11)** -> Número de Professor, Rating, Disciplinas que lecionam(ArrayList de Disciplinas)
 ***
-**MédiaDisciplina** -> Média, disciplina, notas(ArrayList de Resultados) 
+**MédiaDisciplina (Tiago 26-11)** -> Média, disciplina, notas(ArrayList de Resultados) 
 
-**Resultado** -> Frequência, nota 
+**Resultado (Cáudio 26-11)** -> Frequência, nota 
 
-**Contactos** -> ArrayList de Telefone, email
+**Contactos (Tiago 26-11)** -> ArrayList de Telefone, email
 
-**Telefone** -> Número, tipo
+**Telefone (Tiago 26-11)** -> Número, tipo
 
-**Frequência** -> ID, Disciplina, Data da Frequência, Professor que a fez, Nº de Perguntas, Perguntas(ArrayList de Perguntas)
+**Frequência (Cáudio 26-11)** -> ID, Disciplina, Data da Frequência, Professor que a fez, Nº de Perguntas, Perguntas(ArrayList de Perguntas)
 
-**Perguntas** -> Número, Cotação, Texto
+**Perguntas (Cáudio 26-11)** -> Número, Cotação, Texto
 
 ***
 # OBJETICOS NA MAIN
