@@ -2,7 +2,7 @@
 
 **Departamento de (Informática?)?** -> Número do departamento, Composto por vários cursos(ArrayList de Cursos), Localização, Professor Regente do Departamento(Professor do tipo Professor), Professores que fazem parte do Departamento(ArrayList de Professores), Contactos do Departamento
 
-**Curso** -> Número do curso; Composto por várias disciplinas(ArrayList de Disciplinas), por um Código de Curso, Nome, Duração em horas, Média do Último Colocado, data de início, data de fim, alunos(ArrayList de Alunos).
+**Curso** -> Código de Curso; Composto por várias disciplinas(ArrayList de Disciplinas), Nome, Duração em horas, Média do Último Colocado, data de início, data de fim, alunos(ArrayList de Alunos).
 
 ***
 
