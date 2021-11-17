@@ -12,7 +12,7 @@
 ***
 **Pessoa (Gui 26-11)** ->  Nome, telefone, Local de Origem, email, data de nascimento(para a partir daí calcular a idade)
 
-**Aluno EXTENDS Pessoa (Gui 26-11)** -> Número de aluno, ano de escolaridade, Media no momento(Média das "média" de MediaAtual)
+**Aluno EXTENDS Pessoa (Gui 26-11)** -> Número de aluno, ano de escolaridade, Media no momento(Média das "média" de MediaAtual), Média de Entrada
 
 **Professor EXTENDS Pessoa (Gui 26-11)** -> Número de Professor, Rating
 
