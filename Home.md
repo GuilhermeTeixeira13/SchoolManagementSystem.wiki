@@ -57,6 +57,7 @@
 2. Pesquisar curso por palavra contida no nome ;
 3. Qual o curso com uma maior carga horária?
 4. Dado o nome do curso, mostrar as suas provas de ingresso e média do último colocado e a sua duração;
+5. Dado o nome do curso, mostrar todos os professores que lecionam disciplinas desse curso;
 
 **Disciplinas: (Cláudio 10-12)**
 1. Qual a disciplina com a frequência mais longa?
