@@ -6,11 +6,9 @@
 
 ***
 
-**Disciplina** -> Número da disciplina, Nome
+**Disciplina** -> Número da disciplina, Nome, Alunos Inscritos (ArrayList de Aluno), Professores que lecionam(ArrayList de Disciplinas), Frequencias(ArrayList de Frequencias)
 
-**DisciplinaDaUniversidade EXTENDS Disciplina** -> Alunos Inscritos (ArrayList de Aluno), Professores que lecionam(ArrayList de Disciplinas), Frequencias(ArrayList de Frequencias)
-
-**DisciplinaDeIngresso EXTENDS Disciplina** -> e/ou  e tudo o que está em Disciplina(Usar Extends)
+**ProvasDeIngresso** -> Nome, Código, Disciplinas (ArrayList de Strings), e/ou(String)
 ***
 **Pessoa** ->  Nome, telefone, Local de Origem, email, data de nascimento(para a partir daí calcular a idade)
 
