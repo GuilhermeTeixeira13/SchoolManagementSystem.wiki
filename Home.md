@@ -10,7 +10,7 @@
 
 **ProvasDeIngresso (João 26-11)** -> Provas de Ingresso(ArrayList de Strings), e/ou(String)
 ***
-**Pessoa (Gui 26-11)** ->  Nome, telefone, Local de Origem, email, data de nascimento(para a partir daí calcular a idade)
+**Pessoa (Gui 26-11)** ->  Nome, Contactos, Local de Origem, email, data de nascimento(para a partir daí calcular a idade)
 
 **Aluno EXTENDS Pessoa (Gui 26-11)** -> Número de aluno, ano de escolaridade, Media no momento(Média das "média" de MediaAtual), Média de Entrada
 
