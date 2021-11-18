@@ -8,7 +8,7 @@
 
 **Disciplina (João 26-11)** -> Número da disciplina, Nome, Alunos Inscritos (ArrayList de Aluno), Professores que lecionam(ArrayList de Professores), Frequencias(ArrayList de Frequencias)
 
-**ProvasDeIngresso (João 26-11)** -> Nome, Código, Disciplinas (ArrayList de Strings), e/ou(String)
+**ProvasDeIngresso (João 26-11)** -> Provas de Ingresso(ArrayList de Strings), e/ou(String)
 ***
 **Pessoa (Gui 26-11)** ->  Nome, telefone, Local de Origem, email, data de nascimento(para a partir daí calcular a idade)
 
