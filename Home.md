@@ -48,39 +48,38 @@
 **Extra:**
 
 **Escola Profissional de Informática: (João 10-12)** 
-1. Mostrar todos os cursos dessa Escola;
-2. Pesquisar curso por palavra contida no nome;
-3. Mostrar dados sobre o diretor (incluindo as disciplinas que leciona, caso lecione?);
+1. Mostrar dados sobre o diretor (incluindo as disciplinas que leciona, caso lecione?); (A implementar na classe Escola, percorrendo os curos e em cada curso as disciplinas e vendo se leciona algumas...Se sim, devolver a ArrayList com os nomes das disciplinas)
 
 **Cursos: (Gui 10-12)**
-1. Qual foi o curso mais frequentado?
-2. Pesquisar curso por palavra contida no nome ;
-3. Qual o curso com uma maior carga horária?
-4. Dado o nome do curso, mostrar as suas provas de ingresso e média do último colocado e a sua duração;
-5. Dado o nome do curso, mostrar todos os professores que lecionam disciplinas desse curso;
+1. Qual foi o curso mais frequentado? (A implementar na classe Escola)
+2. Pesquisar curso por palavra contida no nome ; (A implementar na classe Escola)
+3. Qual o curso com uma maior carga horária? (A implementar na classe Escola)
+4. Dado o nome do curso, mostrar as suas provas de ingresso e média do último colocado e a sua duração; (A implementar na classe Escola)
+5. Dado o nome do curso, mostrar todos os professores que lecionam disciplinas desse curso; (A implementar na classe Escola)
 
 **Disciplinas: (Cláudio 10-12)**
-1. Qual a disciplina com a frequência mais longa?
-2. Descobrir quais são os professores de determinadas disciplinas;
-4. Mostrar os alunos inscritos em cada disciplina;
-5. Mostrar disciplinas dada parte do nome;
+1. Qual a disciplina com a frequência mais longa? (A implementar na classe Disciplina)
+2. Descobrir quais são os professores de determinadas disciplinas, dando o nome das mesmas; (A implementar na classe Disciplina)
+4. Mostrar os alunos inscritos em cada disciplina; (A implementar na classe Disciplina)
+5. Mostrar disciplinas dada parte do nome; (A implementar na classe Disciplina)
 
 **Frequências: (Tiago 10-12)**
-1. Listar Frequências criadas, dado o nome da disciplina;
-2. Dado um ID de uma frequência, mostrar toda a frequência;
-3. Dado o ID de uma frequência, mostrar a pergunta com maior cotação;
-4. Mostrar frequências por nível de dificuldade;
+1. Listar Frequências criadas, dado o nome da disciplina; (A implementar na classe Frequência)
+2. Dado um ID de uma frequência, mostrar toda a frequência; (A implementar na classe Frequência)
+3. Dado o ID de uma frequência, mostrar a pergunta com maior cotação; (A implementar na classe Frequência)
+4. Mostrar frequências por nível de dificuldade; (A implementar na classe Frequência)
 
 **Professores: (João 10-12)**
-1. Qual o professor que lecionou mais cursos?
-2. Quais são os professores deslocados?
-3. Pesquisar professor por palavra contida no nome;
-4. Qual é o professor com melhor ranking?
-5. Qual o professor mais velho e o mais novo?
+1. Quantas disciplinas lecionou determinado professor? (A implementar na classe Professor)
+2. Qual o professor que lecionou mais disciplinas? (A implementar na classe Professor)
+3. Quais são os professores deslocados? (A implementar na classe Professor)
+4. Pesquisar professor por palavra contida no nome; (A implementar na classe Professor)
+5. Qual é o professor com melhor ranking? (A implementar na classe Professor)
+6. Qual o professor mais velho e o mais novo? (A implementar na classe Professor)
 
 **Alunos: (Gui 10-12)**
-1. Quais os alunos que moram na cidade onde a escola está localizada?
-2. Pesquisar alunos por palavra contida no nome;
-3. Qual o aluno mais velho e o mais novo?
-4. Qual o aluno com melhor média?
-5. Aluno com melhor nota numa dada frequência?
+1. Quais os alunos que moram na cidade onde a escola está localizada? (A implementar na classe Aluno)
+2. Pesquisar alunos por palavra contida no nome; (A implementar na classe Aluno)
+3. Qual o aluno mais velho e o mais novo? (A implementar na classe Aluno)
+4. Qual o aluno com melhor média? (A implementar na classe Aluno)
+5. Aluno com melhor nota numa dada frequência? (A implementar na classe Aluno)
