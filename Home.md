@@ -14,7 +14,7 @@
 
 **Aluno EXTENDS Pessoa (Gui 26-11)** -> Número de aluno, ano de escolaridade, Media no momento(Média das "média" de MediaAtual), Média de Entrada
 
-**Professor EXTENDS Pessoa (Gui 26-11)** -> Número de Professor, Rating
+**Professor EXTENDS Pessoa (João 26-11)** -> Número de Professor, Rating
 
 **Diretor EXTENDS Pessoa (Gui 26-11)** -> Anos de serviço, Formação Académica
 ***
