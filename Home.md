@@ -14,7 +14,7 @@
 
 **Aluno EXTENDS Pessoa (Gui 26-11)** -> Número de aluno, MédiaDasDisciplinas(ArrayList de MediaDisciplina), Média de Entrada
 
-**Professor EXTENDS Pessoa (João 26-11)** -> Número de Professor, Rating, Disciplinas que Leciona
+**Professor EXTENDS Pessoa (João 26-11)** -> Número de Professor, Rating, Disciplinas que Leciona(ArrayList de Disciplinas)
 
 **Diretor EXTENDS Pessoa (Gui 26-11)** -> Anos de serviço, Formação Académica
 ***
