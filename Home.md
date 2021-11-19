@@ -83,3 +83,4 @@
 3. Qual o aluno mais velho e o mais novo? (A implementar na classe Aluno)
 4. Qual o aluno com melhor média? (A implementar na classe Aluno)
 5. Aluno com melhor nota numa dada frequência? (A implementar na classe Aluno)
+6. Aluno mais velho e mais novo? (A implementar da Classe Aluno, depois de elaborar função q calcule a idade)
