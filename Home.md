@@ -33,55 +33,58 @@
 ***
 # OBJETICOS NA MAIN
 
-**Fundamental:**
-
-**Para Aluno(Tiago 10-12)/Curso(Cláudio 10-12)/Professor(Gui 10-12)**
-
-1 – Criar aluno/curso/professor; 
-
-2 – Consultar todos os aluno/curso/professor; (Mostrando os respetivos dados)
-
-3 – Modificar um aluno/curso/professor;
-
-4 – Apagar um aluno/curso/professor;
-
-**Extra:**
-
 **Escola Profissional de Informática: (João 10-12)** 
-1. Mostrar dados sobre o diretor (incluindo as disciplinas que leciona, caso lecione?); (A implementar na classe Escola, percorrendo os curos e em cada curso as disciplinas e vendo se leciona algumas...Se sim, devolver a ArrayList com os nomes das disciplinas)
+1. Informações sobre o Diretor (incluindo as disciplinas que leciona, caso lecione?); (A implementar na classe Escola, percorrendo os curos e em cada curso as disciplinas e vendo se leciona algumas...Se sim, devolver a ArrayList com os nomes das disciplinas)
 2. Alterar diretor (Removendo o antigo automaticamente); ((A implementar na classe Escola)
 3. Modificar dados sobre o diretor (A implementar na classe Escola);
 
 **Cursos: (Gui 10-12)**
-1. Qual foi o curso mais frequentado? (A implementar na classe Escola)
-2. Pesquisar curso por palavra contida no nome ; (A implementar na classe Escola)
-3. Dado o nome do curso, mostrar as suas provas de ingresso e média do último colocado e a sua duração; (A implementar na classe Escola)
-4. Dado o nome do curso, mostrar todos os professores que lecionam disciplinas desse curso; (A implementar na classe Escola)
+1. Listar cursos (A implementar na classe Escola)
+2. Criar curso (A implementar na classe Escola)
+3. Consultar informações de determinado curso (A implementar na classe Escola)
+4. Modificar dados sobre um curso (A implementar na classe Escola)
+5. Remover curso (A implementar na classe Escola)
+6. Mostrar curso mais frequentado (A implementar na classe Escola)
+7. Mostrar professores que lecionam disciplinas de determinado curso (A implementar na classe Escola)
 
 **Disciplinas: (Cláudio 10-12)**
-1. Qual a disciplina com a frequência mais longa? (A implementar na classe Disciplina)
-2. Descobrir quais são os professores de determinadas disciplinas, dando o nome das mesmas; (A implementar na classe Disciplina)
-4. Mostrar os alunos inscritos em cada disciplina; (A implementar na classe Disciplina)
-5. Mostrar disciplinas dada parte do nome; (A implementar na classe Disciplina)
+1. Listar disciplinas (A implementar na classe Disciplina)
+2. Criar disciplina (A implementar na classe Disciplina)
+3. Consultar informações de determinada disciplina (A implementar na classe Disciplina)
+4. Modificar dados sobre uma disciplina (A implementar na classe Disciplina)
+5. Remover disciplina (A implementar na classe Disciplina)
+6. Mostrar qual a disciplina com a frequência mais longa (A implementar na classe Disciplina)
+7. Mostrar professores que lecionam determinada disciplina (A implementar na classe Disciplina)
+8. Mostrar alunos inscritos em determinada disciplina (A implementar na classe Disciplina)
 
 **Frequências: (Tiago 10-12)**
-1. Listar Frequências criadas, dado o nome da disciplina; (A implementar na classe Frequência)
-2. Dado um ID de uma frequência, mostrar toda a frequência; (A implementar na classe Frequência)
-3. Dado o ID de uma frequência, mostrar a pergunta com maior cotação; (A implementar na classe Frequência)
-4. Mostrar frequências por nível de dificuldade; (A implementar na classe Frequência)
+1. Listar Frequências de determinada disciplina (A implementar na classe Frequência)
+2. Mostrar determinada frequência, dado o ID da mesma (A implementar na classe Frequência)
+3. Mostrar a pergunta com maior cotação, de determinada frequência (A implementar na classe Frequência)
+4. Mostrar frequências por nível de dificuldade (A implementar na classe Frequência)
+5. Mostrar frequências elaboradas por determinado professor (A implementar na classe Frequência)
+6. Mostrar frequências de determinado curso (A implementar na classe Frequência)
 
 **Professores: (João 10-12)**
-1. Quantas disciplinas lecionou determinado professor? (A implementar na classe Professor)
-2. Qual o professor que lecionou mais disciplinas? (A implementar na classe Professor)
-3. Quais são os professores deslocados? (A implementar na classe Professor)
-4. Pesquisar professor por palavra contida no nome; (A implementar na classe Professor)
-5. Qual é o professor com melhor ranking? (A implementar na classe Professor)
-6. Qual o professor mais velho e o mais novo? (A implementar na classe Professor)
+1. Listar professores (A implementar na classe Professor)
+2. Criar professor (A implementar na classe Professor)
+3. Consultar informações de determinado professor (A implementar na classe Professor)
+4. Modificar dados sobre um determinado professor (A implementar na classe Professor)
+5. Remover professor (A implementar na classe Professor)
+6. Mostrar quais disciplinas lecionou determinado professor (A implementar na classe Professor)
+7. Mostrar professor que lecionou mais disciplinas (A implementar na classe Professor)
+8. Mostrar professores deslocados (A implementar na classe Professor)
+9. Mostrar qual é o professore com melhor rating (A implementar na classe Professor)
+10. Mostrar professor mais velho e mais novo (A implementar na classe Professor, depois de elaborar função q calcule a idade)
 
 **Alunos: (Gui 10-12)**
-1. Quais os alunos que moram na cidade onde a escola está localizada? (A implementar na classe Aluno)
-2. Pesquisar alunos por palavra contida no nome; (A implementar na classe Aluno)
-3. Qual o aluno mais velho e o mais novo? (A implementar na classe Aluno)
-4. Qual o aluno com melhor média? (A implementar na classe Aluno)
-5. Aluno com melhor nota numa dada frequência? (A implementar na classe Aluno)
-6. Aluno mais velho e mais novo? (A implementar da Classe Aluno, depois de elaborar função q calcule a idade)
+1. Listar alunos (A implementar na classe Aluno)
+2. Criar aluno (A implementar na classe Aluno)
+3. Consultar informações de determinado aluno (A implementar na classe Aluno)
+4. Modificar dados sobre um determinado aluno (A implementar na classe Aluno)
+5. Remover aluno (A implementar na classe Aluno)
+6. Mostrar alunos não deslocados (A implementar na classe Aluno)
+7. Mostrar aluno mais velho e mais novo (A implementar da Classe Aluno, depois de elaborar função q calcule a idade)
+8. Mostrar aluno com melhor e pior média, de determinado curso (A implementar na classe Aluno)
+9. Mostrar aluno com melhor e pior média, de determinado curso (A implementar na classe Aluno)
+10. Mostrar aluno com melhor nota numa determinada frequência (A implementar na classe Aluno)
