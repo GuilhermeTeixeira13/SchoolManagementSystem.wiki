@@ -55,9 +55,8 @@
 **Cursos: (Gui 10-12)**
 1. Qual foi o curso mais frequentado? (A implementar na classe Escola)
 2. Pesquisar curso por palavra contida no nome ; (A implementar na classe Escola)
-3. Qual o curso com uma maior carga horária? (A implementar na classe Escola)
-4. Dado o nome do curso, mostrar as suas provas de ingresso e média do último colocado e a sua duração; (A implementar na classe Escola)
-5. Dado o nome do curso, mostrar todos os professores que lecionam disciplinas desse curso; (A implementar na classe Escola)
+3. Dado o nome do curso, mostrar as suas provas de ingresso e média do último colocado e a sua duração; (A implementar na classe Escola)
+4. Dado o nome do curso, mostrar todos os professores que lecionam disciplinas desse curso; (A implementar na classe Escola)
 
 **Disciplinas: (Cláudio 10-12)**
 1. Qual a disciplina com a frequência mais longa? (A implementar na classe Disciplina)
