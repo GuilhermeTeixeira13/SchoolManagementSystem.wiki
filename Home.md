@@ -49,6 +49,8 @@
 
 **Escola Profissional de Informática: (João 10-12)** 
 1. Mostrar dados sobre o diretor (incluindo as disciplinas que leciona, caso lecione?); (A implementar na classe Escola, percorrendo os curos e em cada curso as disciplinas e vendo se leciona algumas...Se sim, devolver a ArrayList com os nomes das disciplinas)
+2. Alterar diretor (Removendo o antigo automaticamente); ((A implementar na classe Escola)
+3. Modificar dados sobre o diretor (A implementar na classe Escola);
 
 **Cursos: (Gui 10-12)**
 1. Qual foi o curso mais frequentado? (A implementar na classe Escola)
