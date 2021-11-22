@@ -67,6 +67,7 @@
 7. Mostrar frequências por nível de dificuldade (A implementar na classe Frequência)
 8. Mostrar frequências elaboradas por determinado professor (A implementar na classe Frequência)
 9. Mostrar frequências de determinado curso (A implementar na classe Frequência)
+9. Mostrar frequências de determinada disciplina (A implementar na classe Frequência)
 
 **Professores: (João 10-12)**
 1. Listar professores (A implementar na classe Professor)
