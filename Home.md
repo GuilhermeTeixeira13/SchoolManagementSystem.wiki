@@ -59,11 +59,14 @@
 
 **Frequências: (Tiago 10-12)**
 1. Listar Frequências de determinada disciplina (A implementar na classe Frequência)
-2. Mostrar determinada frequência, dado o ID da mesma (A implementar na classe Frequência)
-3. Mostrar a pergunta com maior cotação, de determinada frequência (A implementar na classe Frequência)
-4. Mostrar frequências por nível de dificuldade (A implementar na classe Frequência)
-5. Mostrar frequências elaboradas por determinado professor (A implementar na classe Frequência)
-6. Mostrar frequências de determinado curso (A implementar na classe Frequência)
+2. Criar Frequência (A implementar na classe Frequência)
+3. Mostrar determinada frequência, dado o ID da mesma (A implementar na classe Frequência)
+4. Modificar dados sobre uma Frequência (A implementar na classe Frequência)
+5. Remover Frequência (A implementar na classe Frequência)
+6. Mostrar a pergunta com maior cotação, de determinada frequência (A implementar na classe Frequência)
+7. Mostrar frequências por nível de dificuldade (A implementar na classe Frequência)
+8. Mostrar frequências elaboradas por determinado professor (A implementar na classe Frequência)
+9. Mostrar frequências de determinado curso (A implementar na classe Frequência)
 
 **Professores: (João 10-12)**
 1. Listar professores (A implementar na classe Professor)
