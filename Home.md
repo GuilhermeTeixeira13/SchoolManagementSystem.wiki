@@ -12,13 +12,13 @@
 ***
 **Pessoa (Gui 26-11)** ->  Nome, Contactos, Local de Origem, email, data de nascimento(para a partir daí calcular a idade)
 
-**Aluno EXTENDS Pessoa (Gui 26-11)** -> Número de aluno, MédiaDasDisciplinas(ArrayList de MediaDisciplina), Média de Entrada, Disciplinas a que está inscrito (ArrayList de Disciplinas)
+**Aluno EXTENDS Pessoa (Gui 26-11)** -> Número de aluno, MédiaDasDisciplinas(ArrayList de NotasDisciplina), Média de Entrada, Disciplinas a que está inscrito (ArrayList de Disciplinas)
 
 **Professor EXTENDS Pessoa (João 26-11)** -> Número de Professor, Rating, Disciplinas que Leciona(ArrayList de Disciplinas)
 
 **Diretor EXTENDS Pessoa (Gui 26-11)** -> Anos de serviço, Formação Académica
 ***
-**MédiaDisciplina (Tiago 26-11)** -> Média, disciplina, notas(ArrayList de Resultados) 
+**NotasDisciplina (Tiago 26-11)** -> disciplina, notas(ArrayList de Resultados) 
 
 **Resultado (Cláudio 26-11)** -> Frequência, nota 
 
