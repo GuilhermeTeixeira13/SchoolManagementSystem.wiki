@@ -34,7 +34,7 @@
 # OBJETICOS NA MAIN
 
 **Escola Profissional de Informática: (João 10-12)** 
-1. Informações sobre o Diretor (incluindo as disciplinas que leciona, caso lecione?); (A implementar na classe Escola, percorrendo os curos e em cada curso as disciplinas e vendo se leciona algumas...Se sim, devolver a ArrayList com os nomes das disciplinas)
+1. Criar Diretor
 2. Alterar diretor (Removendo o antigo automaticamente); ((A implementar na classe Escola)
 3. Modificar dados sobre o diretor (A implementar na classe Escola);
 
