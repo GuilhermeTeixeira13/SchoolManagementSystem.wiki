@@ -47,12 +47,11 @@
 4. Modificar dados sobre um curso (A implementar na classe Escola)
 5. Remover curso (A implementar na classe Escola)
 6. Mostrar curso mais frequentado (A implementar na classe Escola)
-7. Mostrar professores que lecionam disciplinas de determinado curso (A implementar na classe Escola)
 
 **Disciplinas: (Cláudio 10-12)**
-1. Listar disciplinas (A implementar na classe Disciplina)
+1. Listar disciplinas (A implementar na classe Curso?)
 2. Criar disciplina (A implementar na classe Disciplina)
-3. Consultar informações de determinada disciplina (A implementar na classe Disciplina)
+3. Consultar informações de determinada disciplina (A implementar na classe Curso) (Perguntar a q curso pretence a disciplina)
 4. Modificar dados sobre uma disciplina (A implementar na classe Disciplina)
 5. Remover disciplina (A implementar na classe Disciplina)
 6. Mostrar qual a disciplina com a frequência mais longa (A implementar na classe Disciplina)
