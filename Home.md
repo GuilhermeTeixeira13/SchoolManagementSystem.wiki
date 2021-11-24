@@ -49,14 +49,14 @@
 6. Mostrar curso mais frequentado (A implementar na classe Escola)
 
 **Disciplinas: (Cláudio 10-12)**
-1. Listar disciplinas (A implementar na classe Curso?)
-2. Criar disciplina (A implementar na classe Disciplina)
-3. Consultar informações de determinada disciplina (A implementar na classe Curso) (Perguntar a q curso pretence a disciplina)
-4. Modificar dados sobre uma disciplina (A implementar na classe Disciplina)
-5. Remover disciplina (A implementar na classe Disciplina)
-6. Mostrar qual a disciplina com a frequência mais longa (A implementar na classe Disciplina)
-7. Mostrar professores que lecionam determinada disciplina (A implementar na classe Disciplina)
-8. Mostrar alunos inscritos em determinada disciplina (A implementar na classe Disciplina)
+1. Listar disciplinas (A implementar na classe Escola)
+2. Criar disciplina (A implementar na classe Escola)
+3. Consultar informações de determinada disciplina (A implementar na classe Escola)
+4. Modificar dados sobre uma disciplina (A implementar na classe Escola)
+5. Remover disciplina (A implementar na classe Escola)
+6. Mostrar qual a disciplina com a frequência mais longa (A implementar na classe Escola)
+7. Mostrar professores que lecionam determinada disciplina (A implementar na classe Escola)
+8. Mostrar alunos inscritos em determinada disciplina (A implementar na classe Escola)
 
 **Frequências: (Tiago 10-12)**
 1. Listar Frequências de determinada disciplina (A implementar na classe Frequência)
