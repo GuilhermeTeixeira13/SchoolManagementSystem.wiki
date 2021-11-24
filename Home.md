@@ -34,36 +34,36 @@
 # OBJETICOS NA MAIN
 
 **Escola Profissional de Informática: (João 10-12)** 
-1. ✔️ Criar Diretor (Removendo o antigo automaticamente); ((A implementar na classe Escola)
-2. Modificar dados sobre o diretor (A implementar na classe Escola);
-3. Listar Pessoas
-4. Mudar informações acerca da escola (Nome, Número, Contactos, Localização)
-5. Mostrar informações da escola
+1. :exclamation:Criar Diretor (Removendo o antigo automaticamente); ((A implementar na classe Escola) ✔️
+2. :exclamation:Modificar dados sobre o diretor (A implementar na classe Escola);
+3. :exclamation:Listar Pessoas
+4. :exclamation:Mudar informações acerca da escola (Nome, Número, Contactos, Localização)
+5. :exclamation:Mostrar informações da escola
 
 **Cursos: (Gui 10-12)**
-1. Listar cursos (A implementar na classe Escola)
-2. Criar curso (A implementar na classe Escola) --> Inserindo logo as disciplinas
-3. Consultar informações de determinado curso (A implementar na classe Escola)
-4. Modificar dados sobre um curso (A implementar na classe Escola)
-5. Remover curso (A implementar na classe Escola)
+1. :exclamation:Listar cursos (A implementar na classe Escola)
+2. :exclamation:Criar curso (A implementar na classe Escola) --> Inserindo logo as disciplinas
+3. :exclamation:Consultar informações de determinado curso (A implementar na classe Escola)
+4. :exclamation:Modificar dados sobre um curso (A implementar na classe Escola)
+5. :exclamation:Remover curso (A implementar na classe Escola)
 6. Mostrar curso mais frequentado (A implementar na classe Escola)
 
 **Disciplinas: (Cláudio 10-12)**
-1. Listar disciplinas (A implementar na classe Escola)
-2. Criar disciplina (A implementar na classe Escola)
-3. Consultar informações de determinada disciplina (A implementar na classe Escola)
-4. Modificar dados sobre uma disciplina (A implementar na classe Escola)
-5. Remover disciplina (A implementar na classe Escola)
+1. :exclamation:Listar disciplinas (A implementar na classe Escola)
+2. :exclamation:Criar disciplina (A implementar na classe Escola)
+3. :exclamation:Consultar informações de determinada disciplina (A implementar na classe Escola)
+4. :exclamation:Modificar dados sobre uma disciplina (A implementar na classe Escola)
+5. :exclamation:Remover disciplina (A implementar na classe Escola)
 6. Mostrar qual a disciplina com a frequência mais longa (A implementar na classe Escola)
 7. Mostrar professores que lecionam determinada disciplina (A implementar na classe Escola)
 8. Mostrar alunos inscritos em determinada disciplina (A implementar na classe Escola)
 
 **Frequências: (Tiago 10-12)**
-1. Listar Frequências de determinada disciplina (A implementar na classe Frequência)
-2. Criar Frequência (A implementar na classe Frequência)
-3. Mostrar determinada frequência, dado o ID da mesma (A implementar na classe Frequência)
-4. Modificar dados sobre uma Frequência (A implementar na classe Frequência)
-5. Remover Frequência (A implementar na classe Frequência)
+1. :exclamation:Listar Frequências de determinada disciplina (A implementar na classe Frequência)
+2. :exclamation:Criar Frequência (A implementar na classe Frequência)
+3. :exclamation:Mostrar determinada frequência, dado o ID da mesma (A implementar na classe Frequência)
+4. :exclamation:Modificar dados sobre uma Frequência (A implementar na classe Frequência)
+5. :exclamation:Remover Frequência (A implementar na classe Frequência)
 6. Mostrar a pergunta com maior cotação, de determinada frequência (A implementar na classe Frequência)
 7. Mostrar frequências por nível de dificuldade (A implementar na classe Frequência)
 8. Mostrar frequências elaboradas por determinado professor (A implementar na classe Frequência)
@@ -71,11 +71,11 @@
 9. Mostrar frequências de determinada disciplina (A implementar na classe Frequência)
 
 **Professores: (João 10-12)**
-1. Listar professores (A implementar na classe Professor)
-2. Criar professor (A implementar na classe Professor)
-3. Consultar informações de determinado professor (A implementar na classe Professor)
-4. Modificar dados sobre um determinado professor (A implementar na classe Professor)
-5. Remover professor (A implementar na classe Professor)
+1. :exclamation:Listar professores (A implementar na classe Professor)
+2. :exclamation:Criar professor (A implementar na classe Professor)
+3. :exclamation:Consultar informações de determinado professor (A implementar na classe Professor)
+4. :exclamation:Modificar dados sobre um determinado professor (A implementar na classe Professor)
+5. :exclamation:Remover professor (A implementar na classe Professor)
 6. Mostrar quais disciplinas lecionou determinado professor (A implementar na classe Professor)
 7. Mostrar professor que lecionou mais disciplinas (A implementar na classe Professor)
 8. Mostrar professores deslocados (A implementar na classe Professor)
@@ -83,11 +83,11 @@
 10. Mostrar professor mais velho e mais novo (A implementar na classe Professor, depois de elaborar função q calcule a idade)
 
 **Alunos: (Gui 10-12)**
-1. Listar alunos (A implementar na classe Aluno)
-2. Criar aluno (A implementar na classe Aluno)
-3. Consultar informações de determinado aluno (A implementar na classe Aluno)
-4. Modificar dados sobre um determinado aluno (A implementar na classe Aluno)
-5. Remover aluno (A implementar na classe Aluno)
+1. :exclamation:Listar alunos (A implementar na classe Aluno)
+2. :exclamation:Criar aluno (A implementar na classe Aluno)
+3. :exclamation:Consultar informações de determinado aluno (A implementar na classe Aluno)
+4. :exclamation:Modificar dados sobre um determinado aluno (A implementar na classe Aluno)
+5. :exclamation:Remover aluno (A implementar na classe Aluno)
 6. Inscrever aluno em curso --> Inscrevendo-o automaticamente nas disciplinas do curso
 7. Mostrar alunos não deslocados (A implementar na classe Aluno)
 8. Mostrar aluno mais velho e mais novo (A implementar da Classe Aluno, depois de elaborar função q calcule a idade)
