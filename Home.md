@@ -42,7 +42,7 @@
 
 **Cursos: (Gui 10-12)**
 1. Listar cursos (A implementar na classe Escola)
-2. Criar curso (A implementar na classe Escola)
+2. Criar curso (A implementar na classe Escola) --> Inserindo logo as disciplinas
 3. Consultar informações de determinado curso (A implementar na classe Escola)
 4. Modificar dados sobre um curso (A implementar na classe Escola)
 5. Remover curso (A implementar na classe Escola)
