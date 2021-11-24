@@ -88,7 +88,8 @@
 3. Consultar informações de determinado aluno (A implementar na classe Aluno)
 4. Modificar dados sobre um determinado aluno (A implementar na classe Aluno)
 5. Remover aluno (A implementar na classe Aluno)
-6. Mostrar alunos não deslocados (A implementar na classe Aluno)
-7. Mostrar aluno mais velho e mais novo (A implementar da Classe Aluno, depois de elaborar função q calcule a idade)
-8. Mostrar aluno com melhor e pior média, de determinado curso (A implementar na classe Aluno, depois de fazer função que calcule a média nas NotasDisciplina)
-9. Mostrar aluno com melhor nota numa determinada frequência (A implementar na classe Aluno)
+6. Inscrever aluno em curso
+7. Mostrar alunos não deslocados (A implementar na classe Aluno)
+8. Mostrar aluno mais velho e mais novo (A implementar da Classe Aluno, depois de elaborar função q calcule a idade)
+9. Mostrar aluno com melhor e pior média, de determinado curso (A implementar na classe Aluno, depois de fazer função que calcule a média nas NotasDisciplina)
+10. Mostrar aluno com melhor nota numa determinada frequência (A implementar na classe Aluno)
