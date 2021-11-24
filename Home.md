@@ -34,7 +34,7 @@
 # OBJETICOS NA MAIN
 
 **Escola Profissional de Informática: (João 10-12)** 
-✔️ 1. Criar Diretor (Removendo o antigo automaticamente); ((A implementar na classe Escola)
+1. ✔️ Criar Diretor (Removendo o antigo automaticamente); ((A implementar na classe Escola)
 2. Modificar dados sobre o diretor (A implementar na classe Escola);
 3. Listar Pessoas
 4. Mudar informações acerca da escola (Nome, Número, Contactos, Localização)
