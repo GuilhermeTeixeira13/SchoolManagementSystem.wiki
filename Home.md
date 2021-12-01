@@ -85,11 +85,11 @@
 10. Mostrar professor mais velho e mais novo (A implementar na classe Professor, depois de elaborar função q calcule a idade)
 
 **Alunos: (Gui 10-12)**
-1. :exclamation:Listar alunos (A implementar na classe Aluno)
-2. :exclamation:Criar aluno (A implementar na classe Aluno)
-3. :exclamation:Consultar informações de determinado aluno (A implementar na classe Aluno)
-4. :exclamation:Modificar dados sobre um determinado aluno (A implementar na classe Aluno)
-5. :exclamation:Remover aluno (A implementar na classe Aluno)
+1. :exclamation:Listar alunos (A implementar na classe Aluno) ✔️ (Verificar outputs)
+2. :exclamation:Criar aluno (A implementar na classe Aluno) ✔️
+3. :exclamation:Consultar informações de determinado aluno (A implementar na classe Aluno) ✔️ (Verificar outputs)
+4. :exclamation:Modificar dados sobre um determinado aluno (A implementar na classe Aluno) ✔️
+5. :exclamation:Remover aluno (A implementar na classe Aluno) ✔️
 6. Atribuir notas(A implementar na classe Aluno)
 7. Inscrever aluno em curso --> Inscrevendo-o automaticamente nas disciplinas do curso
 8. Mostrar alunos não deslocados (A implementar na classe Aluno)
